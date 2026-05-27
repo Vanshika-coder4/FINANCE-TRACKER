@@ -1,0 +1,67 @@
+# 💰 Personal Finance Tracker
+
+A complete Python-based Personal Finance Tracker that helps users manage expenses, track budgets, generate reports, and analyze spending habits using file handling, object-oriented programming, and modular programming concepts.
+
+---
+
+# 🚀 Features
+
+## ✅ Expense Management
+- Add new expenses
+- Remove expenses
+- Search expenses
+- Filter expenses by category/date
+- Track recurring expenses
+
+## ✅ Categories Support
+- Food
+- Transport
+- Shopping
+- Bills
+- Entertainment
+- Health
+- Education
+- Custom categories
+
+## ✅ File Handling
+- Save data to JSON
+- Import/Export CSV
+- Automatic backups
+- Data recovery support
+
+## ✅ Reports & Analytics
+- Monthly expense reports
+- Category-wise breakdown
+- Expense trend analysis
+- Budget tracking
+- Text-based charts and visualizations
+
+## ✅ Advanced Features
+- Budget setting
+- Expense prediction
+- Data export
+- Search and filter functionality
+- Backup and restore system
+
+## ✅ Error Handling
+- File not found handling
+- Invalid input handling
+- Permission error handling
+- Data validation checks
+
+---
+
+# 📂 Project Structure
+
+```bash
+personal_finance_tracker/
+│
+├── main.py
+├── expenses.py
+├── file_handler.py
+├── reports.py
+├── data/
+│   ├── expenses.json
+│   ├── backup.json
+│   └── expenses.csv
+│
